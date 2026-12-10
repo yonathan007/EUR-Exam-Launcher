@@ -129,9 +129,13 @@ De vijf EUR-tentamenregels in stap 2 zijn bijgewerkt (Nederlands en Engels), geb
 - De knop opent een documentweergave binnen de launcher met de officiële PDF *Tentamenregels EUR 2026–2027* (10 pagina's).
 - De knop **Terug naar examenregels** sluit de documentweergave zonder de gekozen instelling of het vinkje te verliezen.
 - De PDF is lokaal meegeleverd; upload het PDF-bestand samen met de overige bestanden naar GitHub Pages.
-- Als de PDF-viewer in ChromeOS-kioskmodus niet werkt, is er een rechtstreekse PDF-link als alternatief. Test beide opties op de beheerde Chromebook.
+- Test de ingesloten PDF-viewer op de beheerde Chromebook. Sinds v0.2.22 is de rechtstreekse PDF-link verwijderd.
 - De originele PDF is Nederlandstalig; alleen de knoppen en begeleidende tekst zijn vertaald.
 
+
+### v0.2.22
+- Rechtstreekse PDF-link onder de documentviewer volledig verwijderd (NL/EN).
+- De ingesloten viewer en terugknop blijven behouden.
 
 ### v0.2.21
 - Informatietekst op stap 3 vervangen door een korte instructie om na afloop de surveillant te informeren (NL/EN).
@@ -141,4 +145,4 @@ De vijf EUR-tentamenregels in stap 2 zijn bijgewerkt (Nederlands en Engels), geb
 
 ### v0.2.19
 - De PDF met volledige tentamenregels staat nu in `assets/de_tentamenregels-eur-2026-2027.pdf`.
-- De ingesloten PDF-viewer en de rechtstreekse PDF-link verwijzen naar deze locatie.
+- De ingesloten PDF-viewer verwijst naar deze locatie.

@@ -22,5 +22,4 @@ header .small{padding:10px 14px;font-size:13px}dialog{border:1px solid #54897e;b
 .full-rules-header{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .full-rules-header h2{font-size:clamp(18px,2.5vw,25px);margin:0}
 .full-rules-pdf{width:100%;flex:1;min-height:0;background:white;border:1px solid #35635c;border-radius:10px}
-#pdf-direct-link{color:#a3e7d3;align-self:flex-start;font-size:14px}
 @media(max-width:650px){.full-rules-header{flex-direction:column;align-items:stretch}.full-rules-view{padding:12px}}
